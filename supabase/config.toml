@@ -1,0 +1,5 @@
+project_id = "dgjxrztnavqtcxfgqkbn"
+
+[auth]
+enabled = true
+enable_signup = false

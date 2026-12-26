@@ -1,0 +1,16 @@
+{
+  "name": "JLPL Coordinator Workspace",
+  "short_name": "JLPL Workspace",
+  "description": "Internal lift installation project & coordination workspace for JLPL.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f9fb",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
